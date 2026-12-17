@@ -17,9 +17,21 @@ One local memory shared across Antigravity, Codex, Claude Code, and MCP so fresh
 
 Models and coding tools turn over every few months; your decisions, corrections, and working standards compound over years. Wary Engine keeps verified memory outside the model over a local Neo4j Community graph, deterministic verbatim span checks (`SpanRefused` on out-of-bounds citations), explicit supersession (`replaces`, `refines`, `suspends`), fail-closed local privacy screening (`Scrub`), an automatic turn-time hook that stays quiet when nothing helps, and a loopback read-only MCP server (`11` typed core tools, `<11,000`-char Turn-1 budget).
 
-### Documentation & Front Door
+### Install (`v1.0.0-alpha.50` Pre-Release)
 
-- **Website:** [waryengine.com](https://waryengine.com)
+```sh
+pip install "wary-engine[local]==1.0.0a50"
+wary example
+```
+
+Or hand setup directly to your coding agent:
+> `Read https://waryengine.com/install.md and help me install Wary Engine`
+
+### Code & Documentation
+
+- **Repository & Releases:** [wary-engine/wary-engine](https://github.com/wary-engine/wary-engine) · [v1.0.0-alpha.50 Pre-Release](https://github.com/wary-engine/wary-engine/releases/tag/v1.0.0-alpha.50)
+- **PyPI:** [pypi.org/project/wary-engine/](https://pypi.org/project/wary-engine/)
+- **Website & Agent Install:** [waryengine.com](https://waryengine.com) · [waryengine.com/install.md](https://waryengine.com/install.md)
 - **End-User Quick Reference:** [waryengine.com/quick-reference/](https://waryengine.com/quick-reference/)
 - **Security & Scrubbing Architecture:** [waryengine.com/security/](https://waryengine.com/security/)
 - **Founding Principles:** [waryengine.com/principles.md](https://waryengine.com/principles.md)
