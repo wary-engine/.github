@@ -41,4 +41,4 @@ Or hand setup directly to your coding agent:
 - General: `hello@waryengine.com`
 - Security disclosures: `security@waryengine.com`
 - Sponsor development: [github.com/sponsors/m-mack](https://github.com/sponsors/m-mack)
-- Built by [Emergence Monkey](https://github.com/Emergence-Monkey)
+- Created by [Matt M. (@m-mack)](https://github.com/m-mack)
