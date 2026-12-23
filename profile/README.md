@@ -24,7 +24,7 @@ pip install "wary-engine[local]==1.0.0a58"
 wary example
 ```
 
-Or clone the repository and point your coding agent at `AGENTS.md` (optional web-guided prompt: `Read https://waryengine.com/install/ and help me install Wary Engine.`).
+Or clone the repository and point your coding agent at `AGENTS.md` (optional web-guided prompt: `Read https://waryengine.com/install.md and help me install Wary Engine.`).
 
 ### Code & Documentation
 
