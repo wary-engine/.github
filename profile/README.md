@@ -17,7 +17,7 @@ One local memory shared across your AI tools so fresh sessions inherit your past
 
 Models and coding tools turn over every few months; your decisions, corrections, and working standards compound over years. Wary Engine keeps verified memory outside the model over a local Neo4j Community graph, deterministic verbatim span checks (`SpanRefused` on out-of-bounds citations), explicit supersession (`replaces`, `refines`, `suspends`), fail-closed local privacy screening (`Scrub`), an automatic turn-time hook that stays quiet when nothing helps, and a loopback read-only MCP server (`12` typed core tools, `<11,000`-char Turn-1 budget).
 
-### Install (`v1.0.0`)
+### Install (`v1.0.1`)
 
 ```sh
 pip install "wary-engine[local]"
@@ -28,7 +28,7 @@ Or clone the repository and point your coding agent at `AGENTS.md` (optional web
 
 ### Code & Documentation
 
-- **Repository & Releases:** [wary-engine/wary-engine](https://github.com/wary-engine/wary-engine) · [v1.0.0 Release](https://github.com/wary-engine/wary-engine/releases/tag/v1.0.0)
+- **Repository & Releases:** [wary-engine/wary-engine](https://github.com/wary-engine/wary-engine) · [v1.0.1 Release](https://github.com/wary-engine/wary-engine/releases/tag/v1.0.1)
 - **PyPI:** [pypi.org/project/wary-engine/](https://pypi.org/project/wary-engine/)
 - **Website & Install:** [waryengine.com](https://waryengine.com) · [waryengine.com/install/](https://waryengine.com/install/)
 - **How It Works & Quick Reference:** [waryengine.com/how-it-works/](https://waryengine.com/how-it-works/) · [Quick Reference](https://waryengine.com/how-it-works/#quick-reference)
